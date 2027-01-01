@@ -8,7 +8,7 @@
 #define STBI_ONLY_PNG
 #include "../../../reference/stb/stb_image.h"
 #define STB_IMAGE_RESIZE_IMPLEMENTATION
-#include "../../../reference/stb/stb_image_resize2.h"
+#include "../../../reference/stb_image_resize/stb_image_resize2.h"
 #define STB_DXT_IMPLEMENTATION
 #include "../../../reference/stb/stb_dxt.h"
 

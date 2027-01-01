@@ -137,7 +137,8 @@ The game's radio is data-driven end to end, so the mod adds data and serves file
   and the music folder `plugins\SDRadio\` with `.github/PUT-YOUR-MUSIC-HERE.txt` (ignored by the scan: not
   an audio extension). Prereleases attach it under its plain name for README.md's
   `releases/latest/download/SDRadio.zip` link. `reference.yml` (also SDIMEFix's) proposes newer pins in
-  `.github/reference.env`: MinHook by release tag, dr_libs and stb by commits that change the files we compile
+  `.github/reference.env`: MinHook by release tag, dr_libs, stb and stb_image_resize (its own repository since
+  November 2026) by commits that change the files we compile
   (the decoders read player-supplied files, so their fixes matter). The `reference\` cache key includes the
   hash of `reference.env`, so adding a file to a `_FILES` list (and to the sparse checkout) refetches.
   The `wine` job (2026-09-27) reruns the built `*_test.exe` on `ubuntu-24.04` under WineHQ's stable Wine

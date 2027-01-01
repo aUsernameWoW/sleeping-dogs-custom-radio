@@ -167,10 +167,11 @@ This software is distributed without any warranty.
 See <http://creativecommons.org/publicdomain/zero/1.0/>.
 ```
 
-## stb_vorbis 1.22, stb_image 2.30, stb_image_resize2 2.18, stb_dxt 1.12
+## stb_vorbis 1.22, stb_image 2.30, stb_dxt 1.12, stb_image_resize2 2.51
 
 https://github.com/nothings/stb (commit 2c980bb) — the Ogg Vorbis decoder and, for the HUD logo, the PNG
-decoder, resizer and DXT compressor, built from source. All four carry the license below: MIT or public
+decoder and DXT compressor — and https://github.com/nothings/stb_image_resize (commit a4f303e), the logo's
+resizer, built from source. All four carry the license below: MIT or public
 domain, at the user's choice; SDRadio uses them under the MIT license.
 
 ```text
