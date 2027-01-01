@@ -129,8 +129,8 @@ SHA-256 固定在 `.github/asi-loader.env`。推送到 `main` 且测试（包括
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader)（ThirteenAG）：压缩包里的 `dinput8.dll`，让游戏加载 mod。它本身还包含 MinHook、[miniz](https://github.com/richgel999/miniz)（Rich Geldreich 等）和 [praydog](https://github.com/praydog) 的 FunctionHookMinHook。
 - [MinHook](https://github.com/TsudaKageyu/minhook)（Tsuda Kageyu，内含 Vyacheslav Patkov 的 Hacker Disassembler Engine）：mod 靠它接入游戏。
 - [dr_libs](https://github.com/mackron/dr_libs)（David Reid；dr_mp3 含 lieff 的 [minimp3](https://github.com/lieff/minimp3)）：解码 MP3、FLAC、WAV。
-- [stb](https://github.com/nothings/stb)（Sean Barrett 等；stb_dxt 原作者 Fabian Giesen，stb_image_resize2 作者 Jeff Roberts
-  和 Jorge L Rodriguez）：stb_vorbis 解码 OGG，stb_image、stb_image_resize2、stb_dxt 处理 PNG 图标。
+- [stb](https://github.com/nothings/stb)（Sean Barrett 等；stb_dxt 原作者 Fabian Giesen）：stb_vorbis 解码 OGG，stb_image、stb_dxt 处理 PNG 图标。
+- [stb_image_resize](https://github.com/nothings/stb_image_resize)（Jeff Roberts 和 Jorge L Rodriguez）：缩放 PNG 图标。
 - [C++/WinRT](https://github.com/microsoft/cppwinrt)（Microsoft）：读取系统媒体会话（SMTC），在 HUD 上显示其他程序正在放的歌名。
 - Windows 的 Media Foundation（Microsoft，系统自带，不在 mod 里）：解码 M4A、WMA 等其他格式。
 
@@ -326,9 +326,10 @@ This mod uses or builds on the work of these people and projects. Thank you.
 - [MinHook](https://github.com/TsudaKageyu/minhook) (Tsuda Kageyu, with Vyacheslav Patkov's Hacker Disassembler Engine): how the mod hooks into the game.
 - [dr_libs](https://github.com/mackron/dr_libs) (David Reid; dr_mp3 contains lieff's
   [minimp3](https://github.com/lieff/minimp3)): decoding MP3, FLAC and WAV.
-- [stb](https://github.com/nothings/stb) (Sean Barrett and others; stb_dxt originally by Fabian Giesen,
-  stb_image_resize2 by Jeff Roberts and Jorge L Rodriguez): stb_vorbis decodes OGG; stb_image, stb_image_resize2
-  and stb_dxt handle the PNG logo.
+- [stb](https://github.com/nothings/stb) (Sean Barrett and others; stb_dxt originally by Fabian Giesen):
+  stb_vorbis decodes OGG; stb_image and stb_dxt handle the PNG logo.
+- [stb_image_resize](https://github.com/nothings/stb_image_resize) (Jeff Roberts and Jorge L Rodriguez): resizes
+  the PNG logo.
 - [C++/WinRT](https://github.com/microsoft/cppwinrt) (Microsoft): reads the system media sessions (SMTC) for the
   song another program plays, shown on the HUD.
 - Windows Media Foundation (Microsoft; part of Windows, not of the mod): decoding M4A, WMA and other formats.
