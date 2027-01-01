@@ -47,12 +47,13 @@
     <MinHookDir>$(MSBuildThisFileDirectory)..\..\reference\minhook\</MinHookDir>
     <DrLibsDir>$(MSBuildThisFileDirectory)..\..\reference\dr_libs\</DrLibsDir>
     <StbDir>$(MSBuildThisFileDirectory)..\..\reference\stb\</StbDir>
+    <StbImageResizeDir>$(MSBuildThisFileDirectory)..\..\reference\stb_image_resize\</StbImageResizeDir>
   </PropertyGroup>
   <PropertyGroup>
     <TargetName>SDRadio</TargetName>
     <TargetExt>.asi</TargetExt>
     <IncludePath>$(MSBuildThisFileDirectory);$(IncludePath)</IncludePath>
-    <ExternalIncludePath>$(MinHookDir)include;$(DrLibsDir);$(StbDir);$(ExternalIncludePath)</ExternalIncludePath>
+    <ExternalIncludePath>$(MinHookDir)include;$(DrLibsDir);$(StbImageResizeDir);$(StbDir);$(ExternalIncludePath)</ExternalIncludePath>
     <GenerateManifest>false</GenerateManifest>
     <OutDir>$(MSBuildThisFileDirectory)build\$(Configuration)\</OutDir>
     <IntDir>$(MSBuildThisFileDirectory)build\obj\$(Configuration)\</IntDir>
